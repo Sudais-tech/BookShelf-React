@@ -1,0 +1,2 @@
+import { Menu, Search } from 'lucide-react';
+export default function Topbar({title,user,onMenu}){return <header className="topbar"><button className="menu-btn" onClick={onMenu}><Menu/></button><div><h2>{title}</h2><p>Welcome back</p></div><div className="top-actions"><div className="search-mini"><Search size={16}/><span>Search your shelf</span></div><div className="avatar">{(user?.name||'R')[0].toUpperCase()}</div></div></header>}
