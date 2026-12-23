@@ -46,3 +46,9 @@ The supplied SoaML guide explicitly excludes online book purchasing/payment proc
 - Vite
 - Supabase
 - CSS
+
+## Book Details Feature
+
+- Users can view book details.
+- Users can explore book information.
+- Book collection is organized.
