@@ -38,3 +38,11 @@ The supplied SoaML guide explicitly excludes online book purchasing/payment proc
 - Book collection management
 - Supabase backend integration
 - Responsive design
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- Vite
+- Supabase
+- CSS
